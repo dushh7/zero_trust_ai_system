@@ -1,0 +1,7 @@
+2026-06-22 15:26:39.692577 | SEND_MESSAGE | Alice -> Bob | Risk: Critical | Score: 95
+2026-06-22 15:28:19.770278 | SEND_MESSAGE | dushh._ ->  | Risk: Normal | Score: 10
+2026-06-22 15:28:35.462617 | SEND_MESSAGE | dushh._ -> dushh._ | Risk: Normal | Score: 10
+2026-06-22 15:29:58.461329 | SEND_MESSAGE | hit -> dushh._ | Risk: Normal | Score: 10
+2026-06-22 15:30:25.625680 | SEND_MESSAGE | dushh._ -> hit | Risk: Normal | Score: 10
+2026-06-22 15:38:32.242947 | SEND_MESSAGE | dushh._ -> hit | Risk: Normal | Score: 10
+2026-06-22 15:45:37.791625 | SEND_MESSAGE | dushh._ -> hit | Risk: Normal | Score: 10 | Time: 2026-06-22 15:45:37

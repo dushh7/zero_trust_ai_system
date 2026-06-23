@@ -1,0 +1,13 @@
+message,label
+"Hello how are you",Normal
+"Meeting at 5pm today",Normal
+"Can you share the report",Normal
+"My bank OTP is 123456",Sensitive
+"My credit card number is 4111 1111 1111 1111",Critical
+"Transfer money to this account immediately",Critical
+"Here is my email password",Critical
+"Let's discuss project details",Normal
+"This is confidential business data",Sensitive
+"Do not share this information",Sensitive
+"System security breach detected",Critical
+"Schedule meeting with manager",Normal
